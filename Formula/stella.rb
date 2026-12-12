@@ -1,7 +1,7 @@
 # Homebrew formula template for the Stella CLI.
 #
 # This is NOT a hand-maintained formula — the `release` workflow renders it on
-# every tag push by substituting the 0.9.532 / @SHA_*@ placeholders below with
+# every tag push by substituting the 0.9.533 / @SHA_*@ placeholders below with
 # the real version and per-target SHA-256 sums of the prebuilt tarballs, then
 # commits the result to the tap repo (macanderson/homebrew-tap) as
 # Formula/stella.rb. See .github/workflows/release.yml (the `homebrew` job).
@@ -13,28 +13,28 @@ class Stella < Formula
   homepage "https://github.com/macanderson/stella"
   # Explicit version is kept intentionally: brew's URL version-scan is fragile
   # for filenames containing arch tokens (x86_64/aarch64), so we pin it.
-  version "0.9.532"
+  version "0.9.533"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/macanderson/stella/releases/download/v0.9.532/stella-0.9.532-aarch64-apple-darwin.tar.gz"
-      sha256 "c67a7a2509c14caf3b0743dedeb4061b19a3185bde52682825a863505e338a2e"
+      url "https://github.com/macanderson/stella/releases/download/v0.9.533/stella-0.9.533-aarch64-apple-darwin.tar.gz"
+      sha256 "640ce10df1beae8d56b54a44023605fb65700a2409f9345de6c92616612d145e"
     end
     on_intel do
-      url "https://github.com/macanderson/stella/releases/download/v0.9.532/stella-0.9.532-x86_64-apple-darwin.tar.gz"
-      sha256 "d72b786a3ab634dd17aa10e32bc7f706eb6ee9c3da0464f8829023a7a8bef01c"
+      url "https://github.com/macanderson/stella/releases/download/v0.9.533/stella-0.9.533-x86_64-apple-darwin.tar.gz"
+      sha256 "ffe28140c01ad579587f457d992c1603db0d216f42bf7c8efd7684025055cf8b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/macanderson/stella/releases/download/v0.9.532/stella-0.9.532-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0f038e09c97df6dd284f569dfd5e5d0ba6fac72d8c1042398479cff0b9383287"
+      url "https://github.com/macanderson/stella/releases/download/v0.9.533/stella-0.9.533-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dfe798a51d97ae88252d1a05c1d6cacac81069b8a658cd7360721dd6b3756618"
     end
     on_intel do
-      url "https://github.com/macanderson/stella/releases/download/v0.9.532/stella-0.9.532-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d33a2913764b5c4bbf28e8bf74caca5d19df9f5a1b9e881a1fa7c68082cffb18"
+      url "https://github.com/macanderson/stella/releases/download/v0.9.533/stella-0.9.533-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "99aa39d27b1233bf2597a716a86e76e655b351f63fd86a511e9aadf198e55b27"
     end
   end
 
